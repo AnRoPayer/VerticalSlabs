@@ -1,0 +1,16 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+group = 'net.anropayer'
+version = '1.0.0'
+base.archivesName = 'verticalslabs-neoforge-1.21.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.1.190'
+    mods {
+        anro_verticalslabs { sourceSet sourceSets.main }
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('jar') { from('LICENSE', 'README.md') }

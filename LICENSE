@@ -1,0 +1,52 @@
+竖半砖非商业源码共享许可 1.0
+Vertical Slabs Noncommercial Source Sharing License 1.0
+LicenseRef-VerticalSlabs-NC-SA-1.0
+
+Copyright (c) 2026 AnRoPayer
+https://github.com/AnRoPayer/VerticalSlabs
+
+1. 范围与授权
+
+本许可仅适用于 AnRoPayer 在本仓库中依本许可发布的竖半砖程序、源码及说明。
+在遵守下列条件的前提下，任何人均可在全球免费、非独占地为非商业目的使用、
+运行、复制、研究、修改、整合、转载和再分发本作品，无需另行申请授权。
+本许可不授予其他项目、商标或第三方依赖的权利。Gradle Wrapper 适用其自身许可。
+
+2. 非商业使用
+
+未经权利人另行书面许可，不得以获取商业利益或金钱报酬为目的使用或传播本作品
+或其衍生作品，包括销售、付费下载、付费整合包、以本作品提供收费服务或将其
+用于营利性服务器。不得把获取本作品或相应源码的途径置于付费墙后。
+
+3. 署名与转载
+
+转载或分发时须保留原作者、版权声明、项目主页和本许可全文。原样转载已包含
+上述信息的 JAR 时，请在发布页面或随附说明中给出本项目链接和相应版本的源码
+链接。修改后分发时，另须明确标出所作修改、修改者及日期，不得冒充原版。
+
+4. 集成代码和共享源码
+
+对本作品进行修改，或将受本许可保护的代码全部或部分复制、改写、编译、嵌入
+其他程序而形成的衍生作品，在向他人提供该作品或其二进制文件时，必须同时：
+
+（a）将包含该代码的整个衍生程序（包括集成该代码的模组整体）按本许可原文
+授权，保留所有适用声明，不得另加限制这些权利的条款；
+（b）在公众无需付费即可访问的位置公开对应版本的完整、可修改的源码，包含
+构建所需脚本、配置及依赖说明，不得以混淆代码、反编译结果或补丁代替；
+（c）在分发页面或随附说明中给出直接可用的源码链接，在持续分发期间维持可用。
+
+仅个人私下修改且不分发时，无须公开源码。将未修改的独立 JAR 与其他独立模组
+一同收录于非商业整合包，或仅与本模组同时运行，不会使其他独立模组受本许可
+约束。此时仍须遵守第 2、3 条。独立提供的游戏、加载器及第三方库适用各自许可。
+
+5. 责任与终止
+
+本作品按现状提供。在适用法律允许的范围内，权利人不作担保，也不承担因使用
+本作品造成损失的责任。违反本许可时，本许可授予违规者的权利自动终止。
+本许可不限制依法无需许可即可行使的权利。
+
+本许可为项目专用条款，中文文本为准。
+English summary: Noncommercial use and redistribution with credit are permitted.
+Distributed derivatives, including mods incorporating this code, must publish
+their complete corresponding source under these same terms. Bundling the
+unmodified independent JAR does not extend these terms to unrelated mods.

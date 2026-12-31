@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="LicenseRef-VerticalSlabs-NC-SA-1.0"
+
+[[mods]]
+modId="anro_verticalslabs"
+version="1.0.0"
+displayName="Vertical Slabs | 竖半砖"
+authors="AnRoPayer"
+displayURL="https://github.com/AnRoPayer/VerticalSlabs"
+description='''Place ordinary slabs vertically with your off hand. 副手放置竖半砖，主手保持原版操作。'''
+
+[[mixins]]
+config="anro_verticalslabs.mixins.json"
+
+[[dependencies.anro_verticalslabs]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.190,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.anro_verticalslabs]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
