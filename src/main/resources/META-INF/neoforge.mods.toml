@@ -4,7 +4,7 @@ license="LicenseRef-VerticalSlabs-NC-SA-1.0"
 
 [[mods]]
 modId="anro_verticalslabs"
-version="1.0.1"
+version="1.0.2"
 logoFile="verticalslabs.png"
 displayName="Vertical Slabs | 竖半砖"
 authors="AnRoPayer"

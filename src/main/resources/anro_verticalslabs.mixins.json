@@ -4,7 +4,7 @@
   "compatibilityLevel": "JAVA_21",
   "package": "net.anropayer.verticalslabs.mixin",
   "plugin": "net.anropayer.verticalslabs.StandalonePlugin",
-  "mixins": ["VerticalSlabMixin", "VerticalSlabBlackstoneMixin"],
+  "mixins": ["VerticalSlabMixin", "VerticalSlabBlackstoneMixin", "VerticalSlabWorldEditMixin", "VerticalSlabStructureMixin"],
   "client": ["VerticalSlabModelMixin"],
   "server": [],
   "injectors": { "defaultRequire": 1 }
