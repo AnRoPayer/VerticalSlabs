@@ -2,6 +2,7 @@
 package net.anropayer.verticalslabs;
 
 import java.lang.reflect.Method;
+import java.util.Map;
 import net.minecraft.core.Direction;
 
 public final class WorldEditSlabTransform {
@@ -13,7 +14,7 @@ public final class WorldEditSlabTransform {
         static final Class<?> PROPERTY = type("registry.state.Property");
         static final Class<?> VECTOR = type("math.Vector3");
         static final Method BLOCK = method(HOLDER, "getBlockType");
-        static final Method GET = method(type("world.block.BlockType"), "getProperty", String.class);
+        static final Method PROPERTIES = method(type("world.block.BlockType"), "getPropertyMap");
         static final Method VALUE = method(HOLDER, "getState", PROPERTY);
         static final Method WITH = method(HOLDER, "with", PROPERTY, Object.class);
         static final Method AT = method(VECTOR, "at", double.class, double.class, double.class);
@@ -42,12 +43,14 @@ public final class WorldEditSlabTransform {
     public static Object apply(Object original, Object transform, Object result) {
         try {
             Object type = Api.BLOCK.invoke(original);
-            Object vertical = Api.GET.invoke(type, SlabSide.PROPERTY.getName());
+            // BlockType.getProperty throws on missing keys, including ordinary clipboard blocks.
+            Map<?, ?> properties = (Map<?, ?>) Api.PROPERTIES.invoke(type);
+            Object vertical = properties.get(SlabSide.PROPERTY.getName());
             if (vertical == null) return result;
-            Object slabType = Api.GET.invoke(type, "type");
-            String half = (String) Api.VALUE.invoke(original, slabType);
-            if ("double".equals(half)) return result;
-            String side = (String) Api.VALUE.invoke(original, vertical);
+            Object slabType = properties.get("type");
+            if (slabType == null || !(Api.VALUE.invoke(original, slabType) instanceof String half)
+                    || !("top".equals(half) || "bottom".equals(half))) return result;
+            if (!(Api.VALUE.invoke(original, vertical) instanceof String side)) return result;
             Direction open = "top".equals(half) ? Direction.DOWN : Direction.UP;
             if ("bottom".equals(half) && !"none".equals(side)) open = Direction.byName(side);
             if (open == null) return result;

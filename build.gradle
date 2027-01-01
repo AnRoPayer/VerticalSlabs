@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'net.anropayer'
-version = '1.0.2'
+version = '1.0.3'
 base.archivesName = 'verticalslabs-neoforge-1.21.1'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 neoForge {

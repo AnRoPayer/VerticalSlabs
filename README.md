@@ -1,6 +1,6 @@
 # 竖半砖 · Vertical Slabs
 
-**[下载竖半砖 JAR · Minecraft 1.21.1 / NeoForge](https://github.com/AnRoPayer/VerticalSlabs/releases/download/v1.0.2/verticalslabs-neoforge-1.21.1-1.0.2.jar)**　·　[所有版本](https://github.com/AnRoPayer/VerticalSlabs/releases)　·　[源码](https://github.com/AnRoPayer/VerticalSlabs/tree/v1.0.2)
+**[下载竖半砖 JAR · Minecraft 1.21.1 / NeoForge](https://github.com/AnRoPayer/VerticalSlabs/releases/download/v1.0.3/verticalslabs-neoforge-1.21.1-1.0.3.jar)**　·　[所有版本](https://github.com/AnRoPayer/VerticalSlabs/releases)　·　[源码](https://github.com/AnRoPayer/VerticalSlabs/tree/v1.0.3)
 
 用手里的普通半砖砌半格厚的墙。主手照常铺地，副手把半砖立起来。无需新物品、配方、按键或模式切换。
 
@@ -42,6 +42,6 @@
 
 ## English
 
-[Download for NeoForge 1.21.1](https://github.com/AnRoPayer/VerticalSlabs/releases/download/v1.0.2/verticalslabs-neoforge-1.21.1-1.0.2.jar). Install on both client and server. Keep your main hand empty and place a slab with your off hand. Click a wall to attach it, or aim near a floor edge to choose the solid half. Click the inner face with a matching slab to complete the block. Back up your world before removing the mod. All standalone injections are skipped when `metaomni_cmd` is present.
+[Download for NeoForge 1.21.1](https://github.com/AnRoPayer/VerticalSlabs/releases/download/v1.0.3/verticalslabs-neoforge-1.21.1-1.0.3.jar). Install on both client and server. Keep your main hand empty and place a slab with your off hand. Click a wall to attach it, or aim near a floor edge to choose the solid half. Click the inner face with a matching slab to complete the block. Back up your world before removing the mod. All standalone injections are skipped when `metaomni_cmd` is present.
 
 Source available for noncommercial use. See [LICENSE](LICENSE) for redistribution and source sharing requirements.
